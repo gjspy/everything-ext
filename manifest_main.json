@@ -1,25 +1,13 @@
 {
 	"manifest_version": 3,
 	"name": "EverythingExt",
-	"version": "1.1.14",
+	"version": "1.1.15",
 
 	"description": "Provides additional features to many sites.",
 
 	"icons": {
 		"100": "icons/100.png"
 	},
-
-	"content_scripts": [
-		{
-			"matches": ["*://*.nowtv.com/*"],
-			"js": ["contentScript.js"],
-			"world": "MAIN"
-		}
-	],
-
-	"host_permissions": [
-		"*://*.nowtv.com/*"
-	],
 
 	"permissions": [
 		"tabs",

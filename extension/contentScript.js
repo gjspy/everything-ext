@@ -1,9 +1,14 @@
-var cMadeInterval = setInterval(() => {
-	let v = document.querySelector("video");
-	v.preservesPitch = false;
-	v.playbackRate = 1 / 1.04;
+if (typeof window.__cStopPlaybackChange === "function") {
+	window.__cStopPlaybackChange();
+}
 
-	console.log("EExt: set 0.96", v);
+var cMadeInterval = setInterval(() => {
+	document.querySelectorAll("video").forEach(v => {
+		v.preservesPitch = false;
+		v.playbackRate = 1 / 1.04;
+		console.log(v);
+	});
+	
 }, 1000);
 
 window.__cStopPlaybackChange = () => {

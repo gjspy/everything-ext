@@ -9,19 +9,6 @@
 		"100": "icons/100.png"
 	},
 
-	"content_scripts": [
-		{
-			"matches": ["*://*.nowtv.com/*"],
-			"js": ["contentScript.js"],
-			"world": "MAIN",
-			"run_at": "document_idle"
-		}
-	],
-
-	"host_permissions": [
-		"*://music.youtube.com/*"
-	],
-
 	"permissions": [
 		"tabs",
 		"storage",
